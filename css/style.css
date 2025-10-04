@@ -1,0 +1,32 @@
+:root {
+  --normal-black: #000;
+  --normal-white: #FFF;
+  --licorice-black: #1B1212;
+}
+
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Host Grotesk", sans-serif;
+  font-style: normal;
+  background-color: var(--licorice-black);
+  color: var(--normal-white);
+  position: relative;
+}
